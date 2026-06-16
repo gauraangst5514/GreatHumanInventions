@@ -1,0 +1,3 @@
+module.exports=[11457,a=>{"use strict";var b=a.i(7997);a.s(["default",0,function({children:a}){return(0,b.jsx)("html",{lang:"en",className:"antialiased",children:(0,b.jsx)("body",{children:a})})},"metadata",0,{title:"Admin | Great Human Inventions",description:"Operational admin panel for products, orders, categories, content, and payment readiness."}])},56290,a=>{a.n(a.i(11457))}];
+
+//# sourceMappingURL=admin-panel_src_app_layout_tsx_0vs5yjc._.js.map

@@ -32,7 +32,8 @@ export function CartClient() {
   const subtotal = useMemo(
     () => enriched.reduce((sum, item) => sum + item.product!.price * item.quantity, 0),
     [enriched],
-  );
+  const shippingCost = subtotal >= 100 ? 0 : 10;
+  const total = subtotal + shippingCost;
 
   if (enriched.length === 0) {
     return (
@@ -109,7 +110,7 @@ export function CartClient() {
           </div>
           <div className="flex justify-between text-neutral-600">
             <span>Tracked shipping</span>
-            <span>Calculated next</span>
+            <span>{shippingCost === 0 ? "Free" : formatPrice(shippingCost)}</span>
           </div>
           <div className="flex justify-between border-t hairline pt-4 text-lg font-semibold">
             <span>Total</span>

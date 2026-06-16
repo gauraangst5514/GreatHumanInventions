@@ -24,6 +24,9 @@ export function Footer() {
           <p className="mt-3 leading-6">
             Encrypted payments, tracked shipping, and 30-day returns on eligible items.
           </p>
+          <p className="mt-4 leading-4">
+            © {new Date().getFullYear()} Great Human Inventions. All rights reserved.
+          </p>
         </div>
       </div>
     </footer>
